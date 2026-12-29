@@ -88,12 +88,12 @@ project's configuration. Personal machine config gets an example, not a checked-
 ```yaml
 panel:
   - name: claude
-    model: anthropic/claude-fable-5
+    model: anthropic/claude-fable-5-2
     thinking: high
     color: accent
     persona: ""            # optional system-prompt append; empty = model diversity only
   - name: gpt
-    model: openai/gpt-6.1-sol  # the example leaves this slot commented: ids differ per install
+    model: openai/gpt-6.2-sol  # the example leaves this slot commented: ids differ per install
     thinking: high
     color: success
   - name: deepseek

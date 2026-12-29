@@ -1,6 +1,6 @@
 panel:
   - name: claude
-    model: anthropic/claude-fable-5
+    model: anthropic/claude-fable-5-2
     thinking: high
     color: accent
     persona: ""            # optional system-prompt append; empty = model diversity only
